@@ -1,0 +1,279 @@
+    1  user config user.email
+    2  git config user.email
+    3  git config user.name
+    4  git config user.name
+    5  git config user.email
+    6  git config --global user.name ´SERGII MAKSYMENKO´
+    7  git config --global user.email ´sergey.maks86@gmail.com´
+    8  git config -list
+    9  git config --list
+   10  git config --global user.name ´SERGII´
+   11  git config --list
+   12  git help
+   13  git help clone
+   14  git help clone
+   15  git help
+   16  git help clone
+   17  git help -g
+   18  git config --global user.name "serj"
+   19  scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/readme.txt .
+   20   ssh-keygen
+   21  cat .ssh/id_ed25519.pub
+   22  ssh ec2-user@linux.itcareerhub.de
+   23  [200~
+   24  ssh ec2-user@linux.itcareerhub.de 
+   25  ssh ec2-user@linux.itcareerhub.de 
+   26  ssh ec2-user@linux.itcareerhub.de 
+   27  exuit
+   28  exit
+   29  scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/test.txt D/Study/ICH/Linux
+   30  scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/test.txt d/Study/ICH/Linux
+   31  scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/test.txt d/study/ich/linux
+   32  scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/test.txt .
+   33  scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/test.txt .
+   34  scp test.txt ec2-user@linux.itcareerhub.de:test.txt/opt/281125-wdm/sergii_max/hello.txt
+   35  scp test.txt ec2-user@linux.itcareerhub.de:test.txt/opt/281125-wdm/sergii_max/hello.txt
+   36  scp test.txt ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/hello.txt
+   37  exit
+   38  ssh ec2-user@linux.itcareerhub.de
+   39  ssh ec2-user@linux.itcareerhub.de
+   40  ps -ef
+   41  top
+   42  q
+   43  exit
+   44  ssh ec2-user@linux.itcareerhub.de
+   45  ps -ef | wc -l
+   46  ps -aux | wc -l
+   47  ssh ec2-user@linux.itcareerhub.de
+   48  ssh ec2-user@linux.itcareerhub.de
+   49  ssh ec2-user@linux.itcareerhub.de
+   50  scp ssh ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/.process_management d:/Study/ICH/Linux/HW/HW6/
+   51  scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/.process_management d:/Study/ICH/Linux/HW/HW6/
+   52  exit
+   53  ssh ec2-user@linox.itcareerhub.de
+   54  ssh ec2-user@linux.itcareerhub.de
+   55  ssh ec2-user@linux.itcareerhub.de
+   56  mkdir Linux
+   57  cd Linux
+   58  ls -la
+   59  git init
+   60  ls -la
+   61  echo "# Linux" >> README.md
+   62  ls -la
+   63  git status
+   64  git add README.md
+   65  git status
+   66  git commit -m "added file README.md"
+   67  git branch
+   68  git branch -M main
+   69  git remote -v
+   70  git remote add origin git@github.com:SergiiMax/Linux.git
+   71  git remote -v
+   72  git push -u origin main
+   73  ls -la
+   74  git add Project
+   75  status
+   76  git status
+   77  git status
+   78  git add .
+   79  git status
+   80  git commit -m "added Project.txt"
+   81  git push
+   82  git log
+   83  git log --oneline
+   84  git log --graph
+   85  git bench
+   86  git branch
+   87  cd ..
+   88  cd Linux
+   89  ls -la
+   90  учше
+   91  exit
+   92  git init
+   93  git branch -M main
+   94  git add LinuxRequirements.png
+   95  ls
+   96  ls -la
+   97  log
+   98  git log
+   99  git status
+  100  git commit -m "Added picture"
+  101  git remote add origin git@github.com:SergiiMax/git_intro.git
+  102  git push -u origin main
+  103  учше
+  104  exit
+  105  status
+  106  git status
+  107  git status
+  108  git add YA_SMOG.log
+  109  git status
+  110  git staged YA_SMOG.log to unstage
+  111  git YA_SMOG.log to unstage
+  112  git status
+  113  git commit -m "added YA_SMOG.log"
+  114  git push
+  115  exit
+  116  ssh ec2-user@linux.itcareerhub.de
+  117  ssh ec2-user@linux.itcareerhub.de
+  118  ssh ec2-user@linux.itcareerhub.de
+  119  echo "# test" >> README.md
+  120  git init
+  121  ls -la
+  122  git branch
+  123  git status
+  124  git add README.md
+  125  git status
+  126  git commit -m "added README.md"
+  127  git log
+  128  git branch 
+  129  git branch -m main
+  130  git branch 
+  131  git remote -v
+  132  git remote add origin git@github.com:SergiiMax/test.git
+  133  git remote -v
+  134  git push -u origin main
+  135  git checkout -b gitignore
+  136  git branch
+  137  git log
+  138  nano .gitignore
+  139  git status
+  140  git add .gitignore
+  141  git status
+  142  git commit -m "added .gitignore"
+  143  git status
+  144  git log
+  145  git switch main
+  146  git log
+  147  git merge gitignore
+  148  git log
+  149  git branch -d gitignore
+  150  git push
+  151  cat .gitignore
+  152  touch 1.bmp 2.txt test.log test2.log
+  153  ls =la
+  154  ls -la
+  155  git status
+  156  git add 2.txt
+  157  git status
+  158  git commit -m "added 2.txt"
+  159  git push
+  160  git status
+  161  git add test2.log
+  162  git status
+  163  git commit -m "added test2.log"
+  164  git status
+  165  git push
+  166  git log
+  167  git log --oneline
+  168  git log --oneline --graph
+  169  git log --oneline
+  170  git checkout c62c535
+  171  git checkout -b bugfix
+  172  git log
+  173  cd
+  174  git clone git@github.com:SergiiMax/lastcall.git
+  175  cd lastcall
+  176  git log
+  177  git checkout - b test
+  178  git checkout -b test
+  179  touch sergii
+  180  echo "10.02.26" > sergii
+  181  cat sergii
+  182  git status
+  183  git add sergii
+  184  git status
+  185  push
+  186  git push
+  187  git push --set-upstream origin test
+  188  git commit -m "added sergii"
+  189  git push
+  190  exit
+  191  echo "# git-branch" >> README.md
+  192  git init
+  193  git status
+  194  git add README.md
+  195  git status
+  196  git commit -m "first commit"
+  197  git status
+  198  git branch -M main
+  199  git remote add origin git@github.com:SergiiMax/git-branch.git
+  200  git push -u origin main
+  201  cit checkout -b gitignore
+  202  git checkout -b gitignore
+  203  nano gitignore
+  204  git add gitignore
+  205  git status
+  206  git commit -m "added gitignore"
+  207  push -u origin gitignore
+  208  git push -u origin gitignore
+  209  exit
+  210   scp ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/script_sergii.sh /d/Study/ICH/Linux
+  211  учше
+  212  exit
+  213  ssh ec2-user@linux.itcareerhub.de
+  214  ssh ec2-user@linux.itcareerhub.de
+  215  git branch
+  216  cd ..
+  217  cd ..
+  218  cd HW
+  219  ls -la
+  220  cd HW10
+  221  git branch
+  222  cd git-branch/
+  223  git bra
+  224  git branch 
+  225  git branch main
+  226  git switch main
+  227  git checkout -b test
+  228  touch text.txt
+  229  git status
+  230  git add text.txt
+  231  git commit -m "added text.txt"
+  232  git push -u origin test
+  233  touch text2.txt
+  234  git add text2.txt
+  235  git commit -m "added text2.txt"
+  236  git push -u origin test
+  237  git log
+  238  git fetch origin
+  239  git rebase origin/main
+  240  git switch main
+  241  git pull
+  242  git switch test
+  243  git rebase
+  244  git fetch origin
+  245  git rabase origin test
+  246  git rebase origin test
+  247  git rebase origin main
+  248  git rebase origin/main
+  249  git switch test
+  250  git pull
+  251  git switch main
+  252  git fetch
+  253  gi log
+  254  git log
+  255  git fetch --all
+  256  git switch test
+  257  git log
+  258  git rebase
+  259  git log --oneline
+  260  git clone git@github.com:SergiiMax/HW11.git
+  261  cd HW11
+  262  git checkout -b feature
+  263  touch README.md
+  264  nano /.
+  265  nano gitignore
+  266  nano .gitignore
+  267  git status
+  268  git add .
+  269  git status
+  270  git rm --cached README.md
+  271  git status
+  272  git add .
+  273  git status
+  274  git commit -m "added README.md | modified .gitignore"
+  275  git commit --amend
+  276  git log
+  277  git switch main
+  278  git merge feature
+  279  history > history.txt

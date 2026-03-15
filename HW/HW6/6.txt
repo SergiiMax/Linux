@@ -1,0 +1,17 @@
+ssh ec2-user@linux.itcareerhub.de
+cd /opt/281125-wdm/sergii_max
+export SERGII_VARIABLE=281125-wdm
+env
+touch .process_management
+date +%D > .process_management
+echo "Welcome to Amazon server" >> .process_management
+cat .process_management
+free -h | grep 'Mem'| awk '{print $1, $2}' >> .process_management
+//top | grep 'root'//
+ps -ef | grep 'root' | wc -l >> .process_management
+env | grep 'SERGII' >> .process_management
+ps -ef | grep "/usr/sbin/sshd -D" | head -1 | awk '{print $2, $3}' >> .process_management
+ps -ef | grep "/usr/sbin/sshd -D" | grep -v 'grep' | awk '{print "PID", $2, "PPID", $3}' >> .process_management
+//history | tail -20//
+scp ssh ec2-user@linux.itcareerhub.de:/opt/281125-wdm/sergii_max/.process_management d:/Study/ICH/Linux/HW/HW6/
+
